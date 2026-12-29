@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockTaku"
-  spec.version      = "1.0.0"
+  spec.version      = "6.6.20.1"
   spec.summary      = "Taku（TopOn/AnyThink）广告变现 SDK 的 GravityDock 适配模块。"
   spec.homepage     = "https://github.com/GravityInfinite/ios-dock-taku"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
